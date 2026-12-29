@@ -15,14 +15,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable} ${plexMono.variable}`}>
+    <html lang="en" className={`${spaceGrotesk.variable} ${inter.variable} ${plexMono.variable} scroll-smooth`}>
       <body className="bg-[#0B0E11] text-[#E7EAEE] min-h-screen font-body">
         <nav className="border-b border-[#1F252D] px-6 py-4 flex items-center gap-6">
           <span className="font-display font-bold tracking-tight">Trade Journal</span>
           <Link href="/" className="text-[#7C8695] hover:text-[#E7EAEE] text-sm transition-colors">Sessions</Link>
           <Link href="/trades" className="text-[#7C8695] hover:text-[#E7EAEE] text-sm transition-colors">Trade Log</Link>
           <Link href="/stats" className="text-[#7C8695] hover:text-[#E7EAEE] text-sm transition-colors">Stats</Link>
-          <Link href="/strategies/bnr" className="text-[#7C8695] hover:text-[#E7EAEE] text-sm transition-colors">Rules</Link>
+          <Link href="/strategies/order-flow" className="text-[#7C8695] hover:text-[#E7EAEE] text-sm transition-colors">Rules</Link>
           <Link href="/calculator" className="text-[#7C8695] hover:text-[#E7EAEE] text-sm transition-colors">Calculator</Link>
         </nav>
         <main className="p-6 max-w-7xl mx-auto">{children}</main>
